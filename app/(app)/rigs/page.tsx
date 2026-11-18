@@ -2,7 +2,7 @@ import "./rigs.css";
 
 export const metadata = {
   title: "Rigs",
-  description: "Uma rig que cuida do seu HYPE sozinha: staking na Hyperliquid com proteção, regra que decide e IA que explica.",
+  description: "Uma rig que cuida do seu HYPE sozinha: staking na Hyperliquid com 75% protegido e uma IA local que decide o resto com cautela.",
 };
 
 export default function Rigs() {
@@ -35,24 +35,35 @@ export default function Rigs() {
       </figure>
       <details className="rig-card rig-how">
         <summary>Como funciona</summary>
-        <h3>Quem decide é a regra, não a IA</h3>
+        <h3>Quem decide é a IA, com cautela</h3>
         <p>
-          As ordens seguem regras fixas, escritas no código e iguais todos os dias. A IA não aposta, não tenta adivinhar
-          preço e não mexe no seu dinheiro. A rig usa uma chave que só opera e nunca saca: o dinheiro continua na sua conta.
+          75% do seu HYPE fica sempre protegido, e isso nenhuma decisão muda. A IA da rig decide sozinha o que fazer com os
+          outros 25%: deixar exposto ao preço para aproveitar a alta, ou proteger também.
         </p>
-        <h3>O papel da IA é deixar tudo claro</h3>
+        <h3>Ela lê o mercado como um trader cuidadoso</h3>
         <ul>
-          <li>Explica cada movimento em português, no momento em que ele acontece.</li>
-          <li>Responde suas perguntas, como &ldquo;por que hoje eu tenho menos HYPE?&rdquo;.</li>
-          <li>Vigia o que a regra não vê: taxa virando contra, validador com problema, margem chegando perto do limite.</li>
-          <li>Faz um resumo do dia, da semana e do mês, comparando com quanto teria rendido só segurando o HYPE.</li>
+          <li>Análise técnica do HYPE: tendência, força do movimento e picos fora do normal.</li>
+          <li>Notícias do dia, de fontes abertas.</li>
+          <li>Baleias: ordens muito grandes, mudanças bruscas nas posições abertas.</li>
+          <li>Calendário da economia americana: emprego (payroll), inflação e juros do Fed.</li>
         </ul>
+        <h3>Na dúvida, ela sai</h3>
+        <p>
+          Em dia de evento, com baleia mexendo ou preço disparando, ela protege tudo e espera passar, sem mandar ordem no
+          meio da confusão. Cada decisão fica registrada com o motivo, em português.
+        </p>
+        <h3>Ela não tem como sacar</h3>
+        <p>
+          Os limites ficam travados no código: sem alavancagem, sem compra além do que você já tem. A rig usa uma chave que
+          só opera e nunca saca: o dinheiro continua na sua conta.
+        </p>
         <h3>Roda em casa, não na nuvem</h3>
         <p>Seus dados não saem dali, e a IA roda na placa de vídeo que estava parada na gaveta.</p>
         <h3>Um botão faz tudo</h3>
         <p>
           Ele liga e desliga a rig, e o anel de luz mostra a saúde da operação: verde quando está tudo certo, laranja
-          quando pede atenção e vermelho quando a margem está apertada.
+          quando pede atenção ou quando a IA está fora do ar (a rig fica protegida) e vermelho quando a margem está
+          apertada.
         </p>
       </details>
 
